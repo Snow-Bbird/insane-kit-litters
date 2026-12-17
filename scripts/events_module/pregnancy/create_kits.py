@@ -484,7 +484,9 @@ def handle_adoption(cat: Cat, other_cat: Optional[Cat] = None):
 def get_amount_of_kits(cat: Cat):
     """Get the amount of kits which will be born."""
     min_kits = get_config("pregnancy.min_kits")
-    min_kit = [min_kits] * get_config(f"pregnancy.one_kit_possibility.{cat.age.value}")
+    min_kit = [min_kits] * get_config(
+        f"pregnancy.one_kit_possibility.{cat.age.value}"
+    )
     two_kits = [min_kits + 1] * get_config(
         f"pregnancy.two_kit_possibility.{cat.age.value}"
     )
@@ -497,10 +499,49 @@ def get_amount_of_kits(cat: Cat):
     five_kits = [min_kits + 4] * get_config(
         f"pregnancy.five_kit_possibility.{cat.age.value}"
     )
+    six_kits = [min_kits + 5] * get_config(
+        f"pregnancy.six_kit_possibility.{cat.age.value}"
+    )
+    seven_kits = [min_kits + 6] * get_config(
+        f"pregnancy.seven_kit_possibility.{cat.age.value}"
+    )
+    eight_kits = [min_kits + 7] * get_config(
+        f"pregnancy.eight_kit_possibility.{cat.age.value}"
+    )
+    nine_kits = [min_kits + 8] * get_config(
+        f"pregnancy.nine_kit_possibility.{cat.age.value}"
+    )
+    ten_kits = [min_kits + 9] * get_config(
+        f"pregnancy.ten_kit_possibility.{cat.age.value}"
+    )
+    eleven_kits = [min_kits + 10] * get_config(
+        f"pregnancy.eleven_kit_possibility.{cat.age.value}"
+    )
+    twelve_kits = [min_kits + 11] * get_config(
+        f"pregnancy.twelve_kit_possibility.{cat.age.value}"
+    )
+    thirteen_kits = [min_kits + 12] * get_config(
+        f"pregnancy.thirteen_kit_possibility.{cat.age.value}"
+    )
+    fourteen_kits = [min_kits + 13] * get_config(
+        f"pregnancy.fourteen_kit_possibility.{cat.age.value}"
+    )
+    fifteen_kits = [min_kits + 14] * get_config(
+        f"pregnancy.fifteen_kit_possibility.{cat.age.value}"
+    )
+    sixteen_kits = [min_kits + 15] * get_config(
+        f"pregnancy.sixteen_kit_possibility.{cat.age.value}"
+    )
+    seventeen_kits = [min_kits + 16] * get_config(
+        f"pregnancy.seventeen_kit_possibility.{cat.age.value}"
+    )
+    eighteen_kits = [min_kits + 17] * get_config(
+        f"pregnancy.eighteen_kit_possibility.{cat.age.value}"
+    )
     max_kits = [get_config("pregnancy.max_kits")] * get_config(
         f"pregnancy.max_kit_possibility.{cat.age.value}"
     )
-    amount = choice(min_kit + two_kits + three_kits + four_kits + five_kits + max_kits)
+    amount = choice(min_kit + two_kits + three_kits + four_kits + five_kits + six_kits + seven_kits + eight_kits + nine_kits + ten_kits + eleven_kits + twelve_kits + thirteen_kits + fourteen_kits + fifteen_kits + sixteen_kits + seventeen_kits + eighteen_kits + max_kits)
     return amount
 
 
